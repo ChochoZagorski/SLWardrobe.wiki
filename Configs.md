@@ -17,6 +17,7 @@ Below is a table explaning the WHOLE config, what option is what variable type, 
 | suits                               | dictionary |               | Define custom suits. Each suit has its own name and list of parts            |
 | example_suit                        |            |               | The name of the suit. This is what you will type in the command "suit"       |
 | description                         | string     | "Custom Suit" | The description of the suit. This is what you will see when using "listsuits"|
+| make_wearer_invisible               | bool       | false         | Makes the wearer completely invisible. And its not like 268, it makes you invisible, but still giving you freedom to interact with doors, shoot guns and have NO visibilty purpleish dark hue effect (or whatever hat does) |
 | wearer_type                         | string     | "Human"       | Wearer type for this suit. This means what bone config will the suit use. For more info please read the BoneMapping part of the wiki! |
 | parts                               | list       |               | List of parts that make up the suit                                          |
 | schematic_name                      | string     | ""            | The name of the schematic that will be binded to the bone                    |
