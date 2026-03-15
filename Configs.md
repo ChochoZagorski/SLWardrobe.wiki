@@ -74,7 +74,7 @@ Below is a table explaning the WHOLE config, what option is what variable type, 
 | scale_y                             | float      | 1             | Schematic scale, with this you can make the schematic larger or smaller on the Y |
 | scale_z                             | float      | 1             | Schematic scale, with this you can make the schematic larger or smaller on the Z |
 | hide_for_wearer                     | bool       | false         | Hide the Bone-Schematic from the player wearing the suit (Other players will still see it) |
-| static                              | bool       | false         | if the schematic should track the weapon location                            |
+| static                              | bool       | false         | if the schematic shouldn't track the weapon location                         |
 
 # BoneMapping
 
